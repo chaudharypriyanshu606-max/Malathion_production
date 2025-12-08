@@ -1,2 +1,4 @@
-# CHE-261-
-A Virtual Company
+# CHE-261- Course Project
+A Virtual Company by team GreenVotex
+
+
